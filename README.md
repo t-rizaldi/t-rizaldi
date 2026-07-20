@@ -73,6 +73,7 @@ I am a passionate Fullstack and Backend Developer dedicated to building innovati
 ### Cloud & DevOps
 <p>
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
 </p>
 
 ### AI & Tools
@@ -94,37 +95,15 @@ I am a passionate Fullstack and Backend Developer dedicated to building innovati
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-### Technical Infrastructure & DevOps
-
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-</p>
-
 ---
 
 ## 🚀 Featured Projects
 
 | Project Name         | Description                                               | Main Tech                         | Link                                           |
 | -------------------- | --------------------------------------------------------- | --------------------------------- | ---------------------------------------------- |
-| **[Project Name 1]** | [A brief sentence about the problem this system solves]   | `Node.js`, `Docker`, `PostgreSQL` | [Repo/Demo](https://github.com/username/repo1) |
-| **[Project Name 2]** | [A brief sentence about the main feature or architecture] | `Python`, `FastAPI`, `OpenAI API` | [Repo/Demo](https://github.com/username/repo2) |
-| **[Project Name 3]** | [A brief sentence about the fullstack web app you built]  | `Next.js`, `Tailwind`, `AWS`      | [Repo/Demo](https://github.com/username/repo3) |
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <!-- Replace "your-github-username" in the ?user= parameter below with your actual GitHub username -->
-  <a href="https://github.com/[your-github-username]">
-    <img src="https://github-readme-stats.vercel.app/api?username=[your-github-username]&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  </a>
-  <a href="https://github.com/[your-github-username]">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[your-github-username]&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
-  </a>
-</p>
+| **Vina Hospital EMR** | This web-based Hospital Management Information System (HMIS) automates and integrates hospital workflows—including patient registration, EMR, pharmacy, and billing—to boost efficiency, minimize human errors, and streamline real-time healthcare management | `Codeigniter`, `PostgreSQL`, `JQuery` | [Link](https://apps.rsuvinaestetica.co.id) |
+| **Langsa Regional General Hospital EMRIS** | EMRIS is a secure, web-based platform that digitizes patient medical records, including diagnoses, treatments, and prescriptions. Built with strict privacy standards, this paperless system provides medical staff with rapid data access to ensure clinical accuracy | `Laravel`, `SQL Server`, `Clean Architecture` | [Link](https://e-rsudlangsa.id) |
+| **Single Sign On (SSO)** | Single Sign-On (SSO) is an integrated authentication system enabling users to access multiple applications with just one login, eliminating the need to manage various usernames and passwords  | `Laravel`, `SQL Server`, `Oauth`      | [Link](https://sso.e-rsudlangsa.id) |
 
 ---
 
@@ -133,16 +112,13 @@ I am a passionate Fullstack and Backend Developer dedicated to building innovati
 I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions. Feel free to reach out to me through any of the platforms below:
 
 <p align="left">
-  <a href="https://linkedin.com/in/[your-linkedin-username]" target="_blank">
+  <a href="https://linkedin.com/in/t-rizaldi" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:[your-email@domain.com]">
+  <a href="mailto:trizaldifadli.job@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://twitter.com/[your-twitter-username]" target="_blank">
-    <img src="https://img.shields.io/badge/X_Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="X Twitter" />
-  </a>
-  <a href="[link-to-your-discord-or-other-platform]" target="_blank">
+  <a href="https://discordapp.com/users/t_rizaldi" target="_blank">
     <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </p>
