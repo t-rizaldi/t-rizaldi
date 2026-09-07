@@ -101,10 +101,10 @@ I am a passionate Fullstack and Backend Developer dedicated to building innovati
 
 | Project Name         | Description                                               | Main Tech                         | Link                                           |
 | -------------------- | --------------------------------------------------------- | --------------------------------- | ---------------------------------------------- |
+| **SIGMA ERP Backend API** | The Plantation ERP product is a comprehensive digital solution that bridges mobile field data with a central management dashboard to optimize operational efficiency and supply chain transparency | `Golang`, `SQL Server`, `Kafka`, `Redis`, `Grafana` | [Link](https://sigmadev.socfindo.co.id) |
 | **Vina Hospital EMR** | This web-based Hospital Management Information System (HMIS) automates and integrates hospital workflows—including patient registration, EMR, pharmacy, and billing—to boost efficiency, minimize human errors, and streamline real-time healthcare management | `Codeigniter`, `PostgreSQL`, `JQuery` | [Link](https://apps.rsuvinaestetica.co.id) |
 | **Langsa Regional General Hospital EMRIS** | EMRIS is a secure, web-based platform that digitizes patient medical records, including diagnoses, treatments, and prescriptions. Built with strict privacy standards, this paperless system provides medical staff with rapid data access to ensure clinical accuracy | `Laravel`, `SQL Server`, `Clean Architecture` | [Link](https://e-rsudlangsa.id) |
 | **Single Sign On (SSO)** | Single Sign-On (SSO) is an integrated authentication system enabling users to access multiple applications with just one login, eliminating the need to manage various usernames and passwords  | `Laravel`, `SQL Server`, `Oauth`      | [Link](https://sso.e-rsudlangsa.id) |
-| **SIGMA ERP Backend API** | The Plantation ERP product is a comprehensive digital solution that bridges mobile field data with a central management dashboard to optimize operational efficiency and supply chain transparency | `Golang`, `SQL Server`, `Kafka`, `Redis`, `Grafana` | [Link](https://sigmadev.socfindo.co.id) |
 
 ---
 
